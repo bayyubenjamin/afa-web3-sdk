@@ -1,0 +1,39 @@
+{
+  "name": "afa-web3-sdk",
+  "version": "1.0.0",
+  "description": "AFA Web3 SDK untuk integrasi Contract, ABI, dan Hooks",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+"types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.js --format cjs,esm --dts --clean --external @supabase/supabase-js --external @web3modal/wagmi",
+    "dev": "tsup src/index.js --format cjs,esm --watch --external @supabase/supabase-js --external @web3modal/wagmi",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web3",
+    "afa",
+    "sdk",
+    "hooks",
+    "crypto"
+  ],
+  "author": "Bayyu Benjamin",
+  "license": "ISC",
+  "devDependencies": {
+    "tsup": "^8.5.1"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "wagmi": "^2.0.0",
+    "viem": "^2.0.0",
+    "@supabase/supabase-js": "^2.0.0",
+    "@web3modal/wagmi": "^4.0.0"
+  }
+}
